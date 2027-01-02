@@ -1,6 +1,6 @@
-scanned_at_utc: 2027-01-01T20:27:58Z
+scanned_at_utc: 2027-01-02T01:37:45Z
 status: success
 ---
-[LADDER_INVERSION] SIGNIFICANT ~$131 edge=43c  KXATPGSPREAD-27JAN02SHESHE2  Ben Shelton vs Alexander Shevchenko: Game Spread
-    >3.5 bid 59c vs >1.5 ask 13c [KXATPGSPREAD-27JAN02SHESHE2-SHE4 / KXATPGSPREAD-27JAN02SHESHE2-SHE2] closes 2027-01-16
-    BIG GAP (> 25c) REVIEW PASSED: executable size ~304 contracts; est. profit ~$130.72
+[LADDER_INVERSION] SIGNIFICANT ~$178 edge=44c  KXATPGSPREAD-27JAN02SHESHE2  Ben Shelton vs Alexander Shevchenko: Game Spread
+    >3.5 bid 59c vs >1.5 ask 12c [KXATPGSPREAD-27JAN02SHESHE2-SHE4 / KXATPGSPREAD-27JAN02SHESHE2-SHE2] closes 2027-01-16
+    BIG GAP (> 25c) REVIEW PASSED: executable size ~405 contracts; est. profit ~$178.20
